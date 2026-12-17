@@ -67,4 +67,4 @@ O ábrelo en Colab con el botón de arriba.
 
 ---
 
-¿Necesitas algo así con los datos de tu institución? [Sivax Intelligence](https://sivax-intelligent.netlify.app/) · [sivax.contacto@gmail.com](mailto:sivax.contacto@gmail.com)
+¿Necesitas algo así con los datos de tu institución? [Sivax Intelligence](https://sivax.cl/) · [sivax.contacto@gmail.com](mailto:sivax.contacto@gmail.com)
